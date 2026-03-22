@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Sazid Hussain 👋
 
-<!--
-**sazidhussain-tech/sazidhussain-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Student (2025–2027)  
+💻 Data Analyst | Backend Developer  
 
-Here are some ideas to get you started:
+## 🔧 Skills
+- Python
+- SQL
+- Excel
+- Power BI
+- JavaScript
+- Node.js
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📚 Currently Learning
+- Data Analysis
+- Backend Development
+
+## 🎯 Goal
+To get a job as a Data Analyst or Backend Developer
+
+## 📩 Contact
+Email: sazidhussain.tech@gmail.com
